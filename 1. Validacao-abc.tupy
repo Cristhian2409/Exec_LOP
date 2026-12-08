@@ -1,0 +1,7 @@
+real A, B, C 
+ler(A,B,C)
+
+real soma <- A + B
+
+se soma < C:
+    escrever("A soma de A+B é: " + soma)

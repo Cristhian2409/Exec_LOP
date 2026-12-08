@@ -1,0 +1,10 @@
+logico val_bool1 <- falso
+logico val_bool2 <- verdadeiro
+
+se (val_bool1 = verdadeiro) e (val_bool2 = verdadeiro):
+    escrever("Ambos são verdadeiros")
+senao:
+    se (val_bool1 == val_bool2):
+        escrever("Ambos são falsos")
+    senao:
+        escrever("São divergentes")

@@ -1,0 +1,12 @@
+inteiro var_num, res, tipo_num
+
+ler(var_num)
+
+tipo_num <- var_num mod 2
+
+se tipo_num == 0:
+    res <- var_num + 5
+    escrever("Valor é par. Número: " + res)
+senao: 
+    res <- var_num + 8
+    escrever("Valor é Impar. Número: " + res)

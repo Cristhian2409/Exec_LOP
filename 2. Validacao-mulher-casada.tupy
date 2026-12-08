@@ -1,0 +1,5 @@
+cadeia nome, sexo, estado_civil
+ler(nome, sexo, estado_civil)
+
+se sexo == "F" e estado_civil == "CASADA":
+    escrever("Mulher e Casada")

@@ -1,0 +1,10 @@
+inteiro num, res
+
+ler(num)
+
+se num >= 0:
+    res <- num*2
+senao:
+    res <- num*3
+    
+escrever(res)

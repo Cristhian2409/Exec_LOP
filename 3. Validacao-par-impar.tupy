@@ -1,0 +1,8 @@
+real n, resto
+ler(n)
+resto <- n mod 2
+
+se resto = 0.0:
+    escrever("O número informado é Par")
+senao: 
+    escrever("O número informado é Impar")

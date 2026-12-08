@@ -1,0 +1,12 @@
+#Operadores relacionais
+
+inteiro a <- 10
+inteiro b <- 20
+cadeia res
+
+se a != b:
+    res <- "São diferentes"
+senao:
+    res <- "São Iguais"
+    
+escrever(res)

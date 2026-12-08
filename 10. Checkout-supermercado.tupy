@@ -1,0 +1,10 @@
+real valor_compra, desconto, valor_com_desconto
+
+ler(valor_compra)
+
+se valor_compra > 100.0:
+    valor_com_desconto <- valor_compra - (valor_compra * 0.10)
+senao:
+    valor_com_desconto <- valor_compra - (valor_compra * 0.05)
+    
+escrever("Valor do desconto: " + "R$ " + valor_com_desconto)

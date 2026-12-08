@@ -1,0 +1,13 @@
+real nota
+ler(nota)
+
+enquanto nota < 0.0 ou nota > 10.0:
+    escrever("Digite uma nota válida entre 0 e 10")
+    ler(nota)
+    
+se nota < 5.0:
+    escrever("Reprovado")
+senao se nota >= 5.0 e nota <= 6.9:
+    escrever("Recuperação")
+senao se nota >= 7.0:
+    escrever("Aprovado")

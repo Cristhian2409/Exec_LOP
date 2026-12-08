@@ -1,0 +1,11 @@
+inteiro valor1, multi_3, multi_5
+
+ler(valor1)
+
+multi_3 <- valor1 mod 3
+multi_5 <- valor1 mod 5
+
+se multi_3 == 0 e multi_5 == 0:
+    escrever("É multiplo de 3 e 5")
+senao: 
+    escrever("Não é multiplo 3 e 5")
